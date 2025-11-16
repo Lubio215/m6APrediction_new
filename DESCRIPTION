@@ -1,0 +1,12 @@
+Package: m6APrediction
+Type: Package
+Title: Predict m6A RNA Modification Sites Using Random Forest Model
+Version: 1.0.0
+Depends: R (>= 3.5.0)
+Imports: randomForest
+Description: A tool to predict m6A modification sites in RNA sequences based on features such as GC content, RNA type, RNA region, and DNA 5-mer sequence, using a pre-trained random forest model.
+License: MIT
+Author: Zijie.Lu <Zijie.Lu23@student.xjtlu.edu.cn>
+Maintainer: Zijie.Lu <Zijie.Lu23@student.xjtlu.edu.cn>
+Encoding: UTF-8
+RoxygenNote: 7.3.3
